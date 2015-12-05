@@ -1,5 +1,3 @@
-# Basi di elettronica
-
 ## Terminologia
 
 **Elettricita'**
