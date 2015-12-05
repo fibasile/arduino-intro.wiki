@@ -9,7 +9,7 @@
     *   Componenti elettronici
     *   Componenti passivi
     *   Transistor, Rele: controllare voltaggi elevati
-    *   [Alimentatori DC](/Alimentatori-DC-6dj8PyoTVI5)
+    *   [Alimentatori DC](Alimentatori-DC)
 
 *   [Simulazioni con 123DCircuits](Simulazioni con 123DCircuits)
 
