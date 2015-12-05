@@ -1,4 +1,4 @@
-**1. Introduzione al physical computing**
+
 
 <u>Argomenti trattati:</u>
 
