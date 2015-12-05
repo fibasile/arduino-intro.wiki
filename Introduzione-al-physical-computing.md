@@ -2,7 +2,7 @@
 
 <u>Argomenti trattati:</u>
 
-*   [Basi di elettronica](/Basi-di-elettronica-BBU3xeCXQXG):
+*   [Basi di elettronica](Basi di elettronica):
 
         *   Come funziona la corrente elettrica
     *   Legge di Ohm
@@ -11,7 +11,7 @@
     *   Transistor, Rele: controllare voltaggi elevati
     *   [Alimentatori DC](/Alimentatori-DC-6dj8PyoTVI5)
 
-*   [Simulazioni con 123DCircuits](/xvFg2aYdAq1#Simulazioni-con-123DCircuits)
+*   [Simulazioni con 123DCircuits](Simulazioni con 123DCircuits)
 
 <u>Slides</u> 
 
