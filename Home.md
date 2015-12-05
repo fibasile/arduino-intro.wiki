@@ -14,4 +14,10 @@
 
 **4. Comunicazione seriale**
 
+
+** Materiali necessari **
+
+- Un notebook
+
+
 **Progetti finali**
