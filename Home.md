@@ -2,9 +2,8 @@
 
 [Fiore Basile](/ep/profile/rW7zxiyw5WJ) <fiore.basile@gmail.com>
 
-**Programma del corso**
+## Programma del corso
 
-[Vedi il calendario delle lezioni](Programma)
 
 [1. Introduzione al Physical computing](Introduzione-al-physical-computing)
 
@@ -13,6 +12,9 @@
 **3. Sensori e attuatori**
 
 **4. Comunicazione seriale**
+
+
+[Vedi il calendario delle lezioni](Programma)
 
 
 ## Materiali necessari
