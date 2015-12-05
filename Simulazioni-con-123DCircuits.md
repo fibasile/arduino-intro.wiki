@@ -24,6 +24,8 @@ Registratevi su
 
 **Usare i pulsanti**
 
+Esempio [Button](https://www.arduino.cc/en/Tutorial/Button)
+
 [Video: Pushbutton](https://123d.circuits.io/circuits/611882#scrolltovideo)
 
 **Usare il multimetro**
@@ -32,12 +34,22 @@ Registratevi su
 
 **Potenziometro**
 
+Esempio Arduino: [ReadAnalogVoltage](https://www.arduino.cc/en/Tutorial/ReadAnalogVoltage)
+
 [Video: Potentiometer](https://123d.circuits.io/circuits/632301#scrolltovideo)
+
+
+**Esempi fatti in classe**
+
+* Lampeggiare un led [Blink](https://www.arduino.cc/en/Tutorial/Blink)
+* Pulsanti [Button](https://www.arduino.cc/en/Tutorial/Button)
+* Regolare la velocita' del led con il potenziometri [AnalogInput](https://www.arduino.cc/en/Tutorial/AnalogInput)
+
 
 **Esercizi:**
 
-Creare un circuito con LED in parallelo e in serie.
+* Creare un circuito con LED in parallelo e in serie.
 
-Aggiungere pulsanti
+* Aggiungere pulsanti
 
-Misurare il voltaggio e la resistenza in vari punti del circuito.
+* Misurare il voltaggio e la resistenza in vari punti del circuito.
