@@ -15,7 +15,7 @@
 **4. Comunicazione seriale**
 
 
-** Materiali necessari **
+## Materiali necessari
 
 - Un notebook
 - un [kit di componenti](http://www.robot-italy.com/en/sidekick-basic-kit-for-arduino-v2.html)
