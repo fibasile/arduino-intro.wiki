@@ -22,6 +22,7 @@
 *   Studiare il materiale visto questa settimana, per dubbi email a fiore.basile@gmail.com con subject Corso Arduino.
 *   Realizzare uno sketch su 123Circuits che usi 3 led, 3 pulsanti e un altro a scelta dei componenti visti.
 *   Pubblicare la descrizione del progetto finale
+*   Realizzare il circuito 555 a partire dallo schema elettrico [Vedi Datasheet 555, pag.12](http://www.ti.com/lit/ds/symlink/lm555.pdf)
 
 <u>Approfondimenti:</u>
 
