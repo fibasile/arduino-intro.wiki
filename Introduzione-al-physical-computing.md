@@ -1,10 +1,8 @@
-
-
 <u>Argomenti trattati:</u>
 
 *   [Basi di elettronica](Basi di elettronica):
 
-        *   Come funziona la corrente elettrica
+    *   Come funziona la corrente elettrica
     *   Legge di Ohm
     *   Componenti elettronici
     *   Componenti passivi
