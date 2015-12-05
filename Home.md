@@ -33,4 +33,6 @@ Opzionale
 - un rotolino di [stagno](http://www.ebay.it/itm/like/331456502683?ul_noapp=true&chn=ps&lpid=96)
 - cavi per elettronica [AWG22](http://www.robot-italy.com/it/hook-up-wire-spool-set-22awg-solid-core-6-x-25-ft.html).
 
-**Progetti finali**
+## Progetti finali
+
+tbd
