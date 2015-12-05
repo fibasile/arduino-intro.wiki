@@ -229,4 +229,4 @@ Resistenze in serie: dividono il voltaggio
 
 Resistenze in parallele: dividono la corrente (Ampere)
 
-[Torna all'Indice][Index]
+[Torna all'Indice](Home)
