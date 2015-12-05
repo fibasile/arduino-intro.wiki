@@ -4,7 +4,7 @@
 
 **Programma del corso**
 
-[Vedi il programma](Programma)
+[Vedi il calendario delle lezioni](Programma)
 
 [1. Introduzione al Physical computing](Introduzione-al-physical-computing)
 
