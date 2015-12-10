@@ -58,3 +58,19 @@ sempre definito anche in assenza di input.
 Come gli input digitali possono avere due stati, gli output ci permettono di controllare processi con due stati, per la luce tramite i led acceso/spento, con dei motori dc, con relay etc.
 
 ![](http://i.imgur.com/APbkIto.png)
+
+
+## Input Analogici
+
+Gli input analogici ci permettono misurare non soltanto una condizione vero/falso, ma un valore variabile in un certo intervallo numerico. Ad esempio la temperatura, il rumore, o la quantita' di gas nell'aria.
+
+L'intervallo di input che normalmente va da 0V al voltaggio di alimentazione (5V), viene convertito di un valore da 0 a 1024 all'interno del microcontroller tramite un ADC (analog digital converter).
+
+Anche se c'e' solo un ADC e' possibile usarlo contemporaneamente* per piu' pin.
+
+![](http://i.imgur.com/vXKphAg.png)
+
+**Video**
+
+[Video 1](https://vimeo.com/86551311)
+[Video 2](https://vimeo.com/90534361)
