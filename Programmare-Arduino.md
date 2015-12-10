@@ -71,10 +71,10 @@ n = (n + m)*z/k
 
 
 <pre>
-a > b
-a < b
-a >= b
-a <= b
+a &gt; b
+a &lt; b
+a &gt;= b
+a &lt;= b
 a == b
 a != b
 a && b // and logico
