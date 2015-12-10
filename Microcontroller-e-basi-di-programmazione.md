@@ -20,13 +20,13 @@
 
 ## Condizionale
 
-`
-if (c == 1) {
-   // fai qualcosa
-} else {
-  // fa qualcos'altro
-}
-`
+
+`if (c == 1) {`
+`   // fai qualcosa`
+`} else {`
+`  // fa qualcos'altro`
+`}`
+
 
 
 `// fai qualcosa in base al contenuto di a *numero*`
