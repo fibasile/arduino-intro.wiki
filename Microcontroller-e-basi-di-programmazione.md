@@ -12,6 +12,12 @@ Il firmware e' il programma che permette di controllare i pin, i contatti che pe
 Il firmware viene programmato una volta nel microcontroller che da quel momento lo eseguira' fino a una nuova
 programmazione. Normalmente viene usato un PC per questo processo.
 
+# Bootloader
+
+Il bootloader e' un programma speciale che viene a volte caricato nel microcontroller dalla fabbrica e consente di eseguire i programmi dell'utente. Arduino ha gia' un bootloader caricato. 
+
+Se costruisco il mio Arduino dai componenti devo caricare io il bootloader.
+
 # Arduino
 
 Arduino e' un microcontroller come altri sul mercato. La particolarita' e' l'ambiente di sviluppo per i firmware
@@ -23,7 +29,12 @@ Arduino e' un microcontroller come altri sul mercato. La particolarita' e' l'amb
 
 ## Com'e' fatto Arduino?
 
-![](http://cdn.1001freedownloads.com/vector/thumb/72408/arduino-publicdomain.png)
+![](http://i.imgur.com/lz4Ywz9.png)
+
+
+
+
+
 
 ## Programmare Arduino
 
