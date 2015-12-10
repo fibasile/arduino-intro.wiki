@@ -22,6 +22,7 @@ Ecco i principali comandi
 
 ## Tipi di dati
 
+<pre>
 int
 long
 boolean 
@@ -29,6 +30,7 @@ void
 char
 byte
 float
+</pre>
 
 ## Variabili
 
