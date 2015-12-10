@@ -20,24 +20,24 @@
 
 ## Condizionale
 
-if (c == 1) {
-   // fai qualcosa
-} else {
-  // fa qualcos'altro
-}
+`if (c == 1) {`
+   `// fai qualcosa`
+`} else {`
+  `// fa qualcos'altro`
+`}`
 
 
-// fai qualcosa in base al contenuto di a *numero*
-switch (a) {
-   case 0:
-    // fai qualcosa
-    break;
-   case 1:
-    // fai qualcosa
-    break;
-   default:
-    // fai qualcos'altro
-}
+`// fai qualcosa in base al contenuto di a *numero*`
+`switch (a) {`
+   `case 0:`
+    `// fai qualcosa`
+    `break;`
+   `case 1:`
+    `// fai qualcosa`
+    `break;`
+   `default:`
+    `// fai qualcos'altro`
+`}`
 
 
 ## Loop
