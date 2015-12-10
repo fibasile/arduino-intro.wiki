@@ -20,13 +20,13 @@
 
 ## Condizionale
 
-
+<pre>
 `if (c == 1) {`
 `   // fai qualcosa`
 `} else {`
 `  // fa qualcos'altro`
 `}`
-
+</pre>
 
 
 `// fai qualcosa in base al contenuto di a *numero*`
