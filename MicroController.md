@@ -19,3 +19,5 @@ programmazione. Normalmente viene usato un PC per questo processo.
 Il bootloader e' un programma speciale che viene a volte caricato nel microcontroller dalla fabbrica e consente di eseguire i programmi dell'utente. Arduino ha gia' un bootloader caricato. 
 
 Se costruisco il mio Arduino dai componenti devo caricare io il bootloader.
+
+[Optiboot il bootloader di Arduino](https://github.com/Optiboot/optiboot)
