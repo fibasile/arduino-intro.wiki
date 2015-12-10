@@ -21,4 +21,10 @@ Vedi [IO Analogici Digitali](IO-Analogici-Digitali)
 
 ## Programmare Arduino
 
+![](http://i.imgur.com/wvYmGWS.jpg)
+
+Installiamo [Arduino IDE](https://www.arduino.cc/en/Main/Software)
+
+Usiamo questa applicazione per scrivere i programmi per Arduino e per caricarli sul microcontroller.
+
 Vedi [Programmare Arduino](Programmare Arduino)
