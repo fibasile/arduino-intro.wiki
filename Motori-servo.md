@@ -2,7 +2,7 @@ I motori servo sono realizzati con una serie di ingranaggi ed un potenziometro c
 
 ## Controllo di un motore servo
 
-http://i.imgur.com/9GIPSgU.png
+![](http://i.imgur.com/9GIPSgU.png)
 
 La larghezza dell'impulso indica il grado da impostare, il centro e' circa 1.5ms.
 
