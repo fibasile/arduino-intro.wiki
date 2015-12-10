@@ -1,5 +1,14 @@
 I motori servo sono realizzati con una serie di ingranaggi ed un potenziometro che permette di posizionare il braccio del motore nel raggio di 180 gradi in maniera abbastanza precisa.
 
+![](http://i.imgur.com/7KUJFdr.png)
+
+I motori hanno tre fili:
+- VCC
+- Ground
+- Controllo
+
+Il pin di controllo va pilotato tramite un voltaggio PWM.
+
 ## Controllo di un motore servo
 
 ![](http://i.imgur.com/9GIPSgU.png)
