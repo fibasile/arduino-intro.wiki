@@ -23,7 +23,7 @@ Arduino e' un microcontroller come altri sul mercato. La particolarita' e' l'amb
 
 ## Com'e' fatto Arduino?
 
-
+![](http://cdn.1001freedownloads.com/vector/thumb/72408/arduino-publicdomain.png)
 
 ## Programmare Arduino
 
