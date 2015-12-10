@@ -53,7 +53,7 @@ while (x>0) {
 
 <pre>
 // ripeti 10 volte
-for (int i=0; i&lquo;10; i++){
+for (int i=0; i&lt;10; i++){
   // fai qualcosa 
 }
 </pre>
