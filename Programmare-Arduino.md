@@ -46,6 +46,19 @@ pluto = 'A';
 pippo = pippo * 32 / 123;
 </pre>
 
+
+## Commenti
+
+<pre>
+/* 
+   Questo e' un commento, viene ignorato 
+   Va su piu' linee
+*/
+
+// Anche questo e' un commento, solo su una linea
+
+</pre>
+
 ## Condizionale
 ### if .. else
 <pre>
