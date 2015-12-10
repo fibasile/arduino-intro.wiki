@@ -59,6 +59,28 @@ pippo = pippo * 32 / 123;
 
 </pre>
 
+## Operazioni
+
+<pre>
+n = n + 1
+n = n / 2
+n = (n + m)*z/k
+</pre>
+
+## Espressioni
+
+
+<pre>
+a > b
+a < b
+a >= b
+a <= b
+a == b
+a != b
+a && b // and logico
+a || b // or logico
+</pre>
+
 ## Condizionale
 ### if .. else
 <pre>
