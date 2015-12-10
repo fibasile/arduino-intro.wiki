@@ -29,7 +29,8 @@
 ## Analog output
 
 - [Fading](https://www.arduino.cc/en/Tutorial/Fading)
-- [Servo sweep](https://www.arduino.cc/en/Tutorial/Sweep) [Servo library](https://www.arduino.cc/en/Reference/Servo)
+- [Servo library](https://www.arduino.cc/en/Reference/Servo)
+- [Servo sweep](https://www.arduino.cc/en/Tutorial/Sweep) 
 - [Servo knob](https://www.arduino.cc/en/Tutorial/Knob)
 
 ## Serial
