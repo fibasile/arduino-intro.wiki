@@ -5,6 +5,8 @@ Diversi tipi di computer sono stati pensati per diversi scopi. Quello che fa fun
 I microcontroller sono dei computer economici che eseguono sempre lo stesso programma.
 Il loro uso principale e' quello di misurare qualcosa dal mondo esterno e rispondere con un output fisico.
 
+![](http://i.imgur.com/vrV5YSb.jpg)
+
 # Firmware
 
 Il firmware e' il programma che permette di controllare i pin, i contatti che permettono al microcontroller di parlare con altri dispositivi e con i componenti del circuito elettronico.
