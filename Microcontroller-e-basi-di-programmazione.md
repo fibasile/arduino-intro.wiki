@@ -56,3 +56,5 @@ sempre definito anche in assenza di input.
 ### Output digitali
 
 Come gli input digitali possono avere due stati, gli output ci permettono di controllare processi con due stati, per la luce tramite i led acceso/spento, con dei motori dc, con relay etc.
+
+![](http://i.imgur.com/APbkIto.png)
