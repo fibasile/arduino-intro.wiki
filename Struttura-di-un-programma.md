@@ -125,3 +125,4 @@ for (int i=0; i&lt;10; i++){
 # Risorse
 
 - [Arduino Cheatsheet](https://cdn.sparkfun.com/assets/f/4/9/2/2/Arduino_Cheat_Sheet-11-12-13.pdf)
+- [Arduino programming notebook](http://playground.arduino.cc/uploads/Main/arduino_notebook_v1-1.pdf)
