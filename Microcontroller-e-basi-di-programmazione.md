@@ -74,3 +74,24 @@ Anche se c'e' solo un ADC e' possibile usarlo contemporaneamente* per piu' pin.
 
 [Video 1](https://vimeo.com/86551311)
 [Video 2](https://vimeo.com/90534361)
+
+## Output analogici
+
+Come per gli input, a volte abbiamo bisogno di un controllo maggiore che il solo acceso/spento. 
+
+In casi come pulsare un led, far girare un motore ad una certa velocita', produrre un suono o muovere un servomotore ad un certo angolo possiamo usare un output analogico.
+
+### PWM
+
+Questo termine descrive la gestione e la generazione di impulsi di larghezza variabile.
+
+La tecnica permette di ottenere una certa corrente media semplicemente spegnendo ed accendendo la corrente con un particolare timing.
+
+![](http://i.imgur.com/quy7gRK.png)
+
+Pulse width: la larghezza del nostro impulso (quanto tempo rimane acceso il pin)
+Period: il periodo acceso spento
+
+Duty cycle: la percentuale in cui il pin e' acceso all'interno di un periodo.
+
+Non tutti i pin del microcontroller possono generare segnali PWM. Su arduino sono marcati con **~**
