@@ -16,9 +16,33 @@ void loop()
 
 # Linguaggio di programmazione
 
+Arduino usa un linguaggio di programmazione chiamato C++ che deriva dal linguaggio C per sintassi.
 
-# C Cheatsheet
+Ecco i principali comandi
 
+## Tipi di dati
+
+int
+long
+boolean 
+void
+char
+byte
+float
+
+## Variabili
+
+`<tipo> <nomevariabile>`
+
+<pre>
+int pippo; // in cima al programma
+char pluto;
+
+pippo = 5
+pluto = 'A';
+
+pippo = pippo * 32 / 123;
+</pre>
 
 ## Condizionale
 ### if .. else
