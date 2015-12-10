@@ -21,5 +21,10 @@ Arduino e' un microcontroller come altri sul mercato. La particolarita' e' l'amb
 - forum Arduino Community
 - migliaia di siti su internet, gruppi, facebook
 
+## Com'e' fatto Arduino?
 
-[Programmare Arduino](Programmare Arduino)
+
+
+## Programmare Arduino
+
+Vedi [Programmare Arduino](Programmare Arduino)
