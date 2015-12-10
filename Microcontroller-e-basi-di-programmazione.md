@@ -11,6 +11,18 @@
 
 # Struttura di un programma
 
+Ogni sketch di Arduino deve contenere le due funzioni setup() e loop()
+
+<pre>
+void setup()
+{
+// Setup viene eseguito solo una volta all'accensione
+}
+void loop()
+{
+// Loop viene chiamato in continuazione fino allo spegnimento.
+}
+</pre>
 
 # Linguaggio di programmazione
 
