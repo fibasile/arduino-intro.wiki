@@ -1,6 +1,3 @@
-
-# Struttura di un programma
-
 Ogni sketch di Arduino deve contenere le due funzioni setup() e loop()
 
 <pre>
