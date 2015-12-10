@@ -39,6 +39,12 @@ void loop() {
 }
 </pre>
 
+Come si vede dall'esempio possiamo ignorare gli impulsi e semplicemente scrivere con
+
+`myservo.write()` 
+
+i gradi a cui il servo deve puntare.
+
 I servo possono essere usati sui pin PWM (marcati con ~)
 
 ## Libreria e esempi
