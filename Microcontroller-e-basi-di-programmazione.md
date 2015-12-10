@@ -31,11 +31,25 @@ Arduino e' un microcontroller come altri sul mercato. La particolarita' e' l'amb
 
 ![](http://i.imgur.com/lz4Ywz9.png)
 
-
-
-
-
-
 ## Programmare Arduino
 
 Vedi [Programmare Arduino](Programmare Arduino)
+
+## Input e Output Digitali
+
+Segnali digitali, hanno due possibili valori OFF-ON,LOW-HIGH,0-1.
+
+Nel microcontroller sono rappresentati come voltaggi.
+
+![Imgur](http://i.imgur.com/hKRh39w.png)
+
+### Input digitali
+
+Gli input digitali ci permettono di rispondere ad una domanda vero-falso, ad esempio se un pulsante e' premuto.
+
+![](http://i.imgur.com/Mela9IV.jpg)
+
+Questo e' un tipico input digitale. Con la resistenza connessa a VCC "pull-up" ci assicuriamo che il segnale sia 
+sempre definito anche in assenza di input.
+
+
