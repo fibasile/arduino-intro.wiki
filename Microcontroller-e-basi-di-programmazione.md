@@ -19,7 +19,7 @@
 
 
 ## Condizionale
-
+### if .. else
 <pre>
 if (c == 1) {
    // fai qualcosa
@@ -28,6 +28,7 @@ if (c == 1) {
 }
 </pre>
 
+### switch
 <pre>
 // fai qualcosa in base al contenuto di a *numero*
 switch (a) {
@@ -43,6 +44,8 @@ switch (a) {
 </pre>
 
 ## Loop
+
+### while
 <pre>
 // ripeti finche x e' positivo
 while (x>0) {
@@ -50,7 +53,7 @@ while (x>0) {
 } 
 </pre>
 
-
+### for
 <pre>
 // ripeti 10 volte
 for (int i=0; i&lt;10; i++){
