@@ -50,12 +50,14 @@ while (x>0) {
 } 
 </pre>
 
+
 <pre>
 // ripeti 10 volte
 for (int i=0; i<10; i++){
   // fai qualcosa 
 }
 </pre>
+
 
 # Risorse
 
