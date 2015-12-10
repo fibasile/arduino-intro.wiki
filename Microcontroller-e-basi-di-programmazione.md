@@ -31,9 +31,7 @@ Arduino e' un microcontroller come altri sul mercato. La particolarita' e' l'amb
 
 ![](http://i.imgur.com/lz4Ywz9.png)
 
-## Programmare Arduino
 
-Vedi [Programmare Arduino](Programmare Arduino)
 
 ## Input e Output Digitali
 
@@ -95,3 +93,7 @@ Period: il periodo acceso spento
 Duty cycle: la percentuale in cui il pin e' acceso all'interno di un periodo.
 
 Non tutti i pin del microcontroller possono generare segnali PWM. Su arduino sono marcati con **~**
+
+## Programmare Arduino
+
+Vedi [Programmare Arduino](Programmare Arduino)
