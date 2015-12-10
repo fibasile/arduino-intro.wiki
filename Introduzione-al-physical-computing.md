@@ -13,7 +13,7 @@
 
 <u>Slides</u> 
 
-[Basi di elettronica](/BBU3xeCXQXG#Basi-di-elettronica)
+[Basi di elettronica](Basi di elettronica)
 
 <u>Per la prossima settimana:</u>
 
